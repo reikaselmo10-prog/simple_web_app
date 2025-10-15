@@ -1,0 +1,128 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background: url('../images/OIP1.jpg') no-repeat center center/cover;
+    background-size: cover;
+    background-position: center;
+    margin:0;
+
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    background-color: #000;
+    color: #fff;
+    padding: 1rem 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    padding: 2rem;
+    width: 100%;          
+    max-width: 400px;    
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputbox {
+    position: relative;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.inputbox input {
+    width: 100%;
+    padding: 9px 7px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #fff;
+    color: #000;
+    outline: none;
+    font-size: 1rem;
+}
+
+.inputbox label {
+    position: absolute;
+    top: 30%;
+    left: 5px;
+    transform: translateY(-10%);
+    pointer-events: none;
+    color: #000;
+    transition: 0.3s;
+}
+
+.inputbox input:focus ~ label,
+.inputbox input:valid ~ label {
+    top: -10px;
+    font-size: 0.85rem;
+    color: #504949;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: skyblue;
+    border: none;
+    border-radius: 1px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+p {
+    text-align: center;
+    margin-top: 10px;
+}
+h2 {
+    text-align: center;
+     font-size: 2rem;
+      margin-bottom: 1px;
+}
+
+p a {
+    color: blue;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
